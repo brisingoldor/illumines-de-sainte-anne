@@ -2,6 +2,8 @@
 
 Site officiel de la course associative Illumines de Sainte-Anne.
 
-## Publication
+## Site
 
-Placez la page d'accueil fournie dans `index.html` à la racine du dépôt. Les changements seront ensuite publiés automatiquement sur GitHub Pages avec GitHub Actions. Le déploiement est ignoré tant que `index.html` n'existe pas.
+Le site est en ligne : [illumines-de-sainte-anne](https://brisingoldor.github.io/illumines-de-sainte-anne/).
+
+Les changements apportés à `index.html` sont publiés automatiquement sur GitHub Pages à chaque mise à jour de la branche `main`.
